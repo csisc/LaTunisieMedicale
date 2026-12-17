@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "La Tunisie Médicale - Archives",
+  "description": "Explore and search articles from La Tunisie Médicale via TunisMed Wikibase SPARQL queries.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
