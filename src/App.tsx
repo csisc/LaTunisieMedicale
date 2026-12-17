@@ -786,6 +786,11 @@ SELECT ?article ?kind ?concept ?conceptLabel (LANG(?conceptLabel) AS ?lang) WHER
             alt="AI Studio"
             className="h-10 w-auto object-contain hover:scale-105 transition-transform"
           />
+          <img
+            src="https://raw.githubusercontent.com/csisc/LaTunisieMedicale/refs/heads/main/img/wikibase.png"
+            alt="Wikibase Cloud"
+            className="h-10 w-auto object-contain hover:scale-105 transition-transform"
+          />
         </div>
       </footer>
     </div>
