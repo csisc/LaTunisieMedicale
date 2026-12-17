@@ -462,7 +462,7 @@ SELECT ?article ?kind ?concept ?conceptLabel (LANG(?conceptLabel) AS ?lang) WHER
           />
           <h1 className="text-4xl font-semibold tracking-tight mb-2">La Tunisie Médicale</h1>
           <p className="text-slate-500 mb-8 font-medium">
-            Article Explorer via{' '}
+            Article Explorer from 1911 to 2008 via{' '}
             <a
               href="https://tunismed.wikibase.cloud/"
               target="_blank"
